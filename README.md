@@ -16,6 +16,8 @@ three ways: no regularization, dropout (0.5) plus weight decay (5e-4), and "stru
 node's word features are replaced with a constant (this run also uses dropout and weight decay). Test
 scores come from the epoch with the best validation AUC, and everything is averaged over 5 random splits.
 
+[![Architecture diagram of samarthh01/cora-link-prediction](https://gitdiagram.com/samarthh01/cora-link-prediction/diagram.png)](https://gitdiagram.com/samarthh01/cora-link-prediction?utm_source=readme&utm_medium=picture)
+
 ## Results
 Mean ± std over seeds 0 to 4.
 

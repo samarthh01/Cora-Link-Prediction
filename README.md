@@ -1,22 +1,18 @@
 # Link Prediction on Cora: SQL Features vs. GCN
 
 I predict missing citation links in the Cora graph (2,708 papers, 5,278 citation edges) and compare
-two approaches: hand-built structural features computed in SQL, and a 2-layer GCN in PyTorch Geometric.
+two approaches: structural features built with SQL and pandas, and a 2-layer GCN in PyTorch Geometric.
 I also test the GCN with and without regularization, and with node features removed.
 
 ## Approach
 Edges are split 85/5/10 into train, validation, and test, with an equal number of random non-edges
-as negatives. For the SQL baseline I load the training graph into SQLite and compute degree, common
-neighbors, Jaccard similarity, and preferential attachment for each candidate pair, then fit logistic
-regression. These features only use training edges, and if a candidate pair is itself a training edge,
+as negatives. For the SQL baseline I load the training graph into SQLite and use a query to get each candidate pair's degrees and common-neighbor count, then compute Jaccard similarity and preferential attachment in pandas and fit logistic regression. These features only use training edges, and if a candidate pair is itself a training edge,
 I subtract it from the degree counts so the model can't see its own answer.
 
 The GCN is a 2-layer encoder with a dot-product decoder, trained with binary cross-entropy. I run it
 three ways: no regularization, dropout (0.5) plus weight decay (5e-4), and "structure only," where every
 node's word features are replaced with a constant (this run also uses dropout and weight decay). Test
 scores come from the epoch with the best validation AUC, and everything is averaged over 5 random splits.
-
-[![Architecture diagram of samarthh01/cora-link-prediction](https://gitdiagram.com/samarthh01/cora-link-prediction/diagram.png)](https://gitdiagram.com/samarthh01/cora-link-prediction?utm_source=readme&utm_medium=picture)
 
 ## Results
 Mean ± std over seeds 0 to 4.

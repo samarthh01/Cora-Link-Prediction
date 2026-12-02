@@ -1,0 +1,225 @@
+{
+  "GCN, structure only (constant node features)": [
+    {
+      "epoch": 5,
+      "val": {
+        "roc_auc": 0.6821191574260146,
+        "avg_precision": 0.7049202798550402
+      },
+      "test": {
+        "roc_auc": 0.6886533275243132,
+        "avg_precision": 0.7149750158584629
+      }
+    },
+    {
+      "epoch": 5,
+      "val": {
+        "roc_auc": 0.6996197718631179,
+        "avg_precision": 0.7368738214823131
+      },
+      "test": {
+        "roc_auc": 0.646758170734781,
+        "avg_precision": 0.6664625913809219
+      }
+    },
+    {
+      "epoch": 10,
+      "val": {
+        "roc_auc": 0.6862105856669896,
+        "avg_precision": 0.7236867641688229
+      },
+      "test": {
+        "roc_auc": 0.6468931944449445,
+        "avg_precision": 0.6853196054537414
+      }
+    },
+    {
+      "epoch": 5,
+      "val": {
+        "roc_auc": 0.6863479304312625,
+        "avg_precision": 0.7017889389577224
+      },
+      "test": {
+        "roc_auc": 0.6837924739584271,
+        "avg_precision": 0.7116923702164206
+      }
+    },
+    {
+      "epoch": 5,
+      "val": {
+        "roc_auc": 0.666187164770345,
+        "avg_precision": 0.6923086147630899
+      },
+      "test": {
+        "roc_auc": 0.6670081266270358,
+        "avg_precision": 0.6933660940575564
+      }
+    }
+  ],
+  "SQL features + logistic regression": [
+    {
+      "val": {
+        "roc_auc": 0.7930575835995894,
+        "avg_precision": 0.8434403797323361
+      },
+      "test": {
+        "roc_auc": 0.7928988330350809,
+        "avg_precision": 0.8488027959092735
+      }
+    },
+    {
+      "val": {
+        "roc_auc": 0.8044427416906418,
+        "avg_precision": 0.8653014200802758
+      },
+      "test": {
+        "roc_auc": 0.7740927306835079,
+        "avg_precision": 0.837114081592006
+      }
+    },
+    {
+      "val": {
+        "roc_auc": 0.812336451300438,
+        "avg_precision": 0.8556533974156084
+      },
+      "test": {
+        "roc_auc": 0.7901605521929651,
+        "avg_precision": 0.8492980881100635
+      }
+    },
+    {
+      "val": {
+        "roc_auc": 0.75267099423152,
+        "avg_precision": 0.8170015672363736
+      },
+      "test": {
+        "roc_auc": 0.7551227995636033,
+        "avg_precision": 0.8253338849766388
+      }
+    },
+    {
+      "val": {
+        "roc_auc": 0.8267431942054967,
+        "avg_precision": 0.8709874664870685
+      },
+      "test": {
+        "roc_auc": 0.8133468237022421,
+        "avg_precision": 0.8590111592622806
+      }
+    }
+  ],
+  "GCN, no regularization": [
+    {
+      "epoch": 20,
+      "val": {
+        "roc_auc": 0.8524772658271769,
+        "avg_precision": 0.8287171707144573
+      },
+      "test": {
+        "roc_auc": 0.8682312614095035,
+        "avg_precision": 0.8692729857718648
+      }
+    },
+    {
+      "epoch": 35,
+      "val": {
+        "roc_auc": 0.8978877820989172,
+        "avg_precision": 0.9088251529613118
+      },
+      "test": {
+        "roc_auc": 0.8747916134073143,
+        "avg_precision": 0.86385864199873
+      }
+    },
+    {
+      "epoch": 30,
+      "val": {
+        "roc_auc": 0.8707079761164684,
+        "avg_precision": 0.8655017586741018
+      },
+      "test": {
+        "roc_auc": 0.8799585207162379,
+        "avg_precision": 0.8743507460885728
+      }
+    },
+    {
+      "epoch": 35,
+      "val": {
+        "roc_auc": 0.859185473261143,
+        "avg_precision": 0.8514508146574519
+      },
+      "test": {
+        "roc_auc": 0.8628807218547577,
+        "avg_precision": 0.8595908706460464
+      }
+    },
+    {
+      "epoch": 35,
+      "val": {
+        "roc_auc": 0.8519423441136926,
+        "avg_precision": 0.8561456709723545
+      },
+      "test": {
+        "roc_auc": 0.8668702224110555,
+        "avg_precision": 0.8680999904474294
+      }
+    }
+  ],
+  "GCN, dropout + weight decay": [
+    {
+      "epoch": 30,
+      "val": {
+        "roc_auc": 0.8751608379476357,
+        "avg_precision": 0.8730584569308403
+      },
+      "test": {
+        "roc_auc": 0.9020159940085478,
+        "avg_precision": 0.9051887511888947
+      }
+    },
+    {
+      "epoch": 35,
+      "val": {
+        "roc_auc": 0.9267012679090345,
+        "avg_precision": 0.9351970341237651
+      },
+      "test": {
+        "roc_auc": 0.8894821930731036,
+        "avg_precision": 0.8930516944996677
+      }
+    },
+    {
+      "epoch": 30,
+      "val": {
+        "roc_auc": 0.8997527794243086,
+        "avg_precision": 0.9060971786243353
+      },
+      "test": {
+        "roc_auc": 0.922337962546223,
+        "avg_precision": 0.9175548603082435
+      }
+    },
+    {
+      "epoch": 80,
+      "val": {
+        "roc_auc": 0.8922783327791352,
+        "avg_precision": 0.897462099628518
+      },
+      "test": {
+        "roc_auc": 0.8877142826280293,
+        "avg_precision": 0.8975644261639271
+      }
+    },
+    {
+      "epoch": 25,
+      "val": {
+        "roc_auc": 0.9009382816001388,
+        "avg_precision": 0.8946668315826249
+      },
+      "test": {
+        "roc_auc": 0.9138764767093102,
+        "avg_precision": 0.9134061784050562
+      }
+    }
+  ]
+}

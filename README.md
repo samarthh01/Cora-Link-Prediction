@@ -1,4 +1,4 @@
-# Link Prediction on Cora: SQL Features vs. GCN
+## Link Prediction on Cora: SQL Features vs. GCN
 
 Predicts missing citation links in the Cora graph (2,708 papers, 5,278 citation edges) and compares
 two approaches: structural features built with SQL and pandas, and a 2-layer GCN in PyTorch Geometric.
@@ -48,5 +48,3 @@ hidden size) beyond the defaults.
     python gnn.py --structure-only    # structure-only ablation
     python run_all.py                 # everything, 5 seeds -> results/summary.md
 
-Cora downloads automatically on first run. Splits and model initialization are seeded, so
-`python run_all.py` reproduces the table on the same setup.

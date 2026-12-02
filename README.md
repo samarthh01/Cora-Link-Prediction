@@ -30,7 +30,7 @@ Mean ± std over seeds 0 to 4.
 The best GCN beats the SQL baseline by about 0.118 test AUC (0.903 vs 0.785), much more than the
 split-to-split spread.
 
-Most of that gap seems to come from the word features rather than the graph. With constant features the
+The GCN depends heavily on the word features. With constant features, the
 GCN drops to 0.667, below the SQL baseline, while the same setup with word features gets 0.903.
 
 Dropout and weight decay add 0.032 AUC over the unregularized GCN (0.871 to 0.903). That's larger than

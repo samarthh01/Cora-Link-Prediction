@@ -9,8 +9,7 @@ Edges are split 85/5/10 into train, validation, and test, with an equal number o
 as negatives. For the SQL baseline I load the training graph into SQLite and use a query to get each candidate pair's degrees and common-neighbor count, then compute Jaccard similarity and preferential attachment in pandas and fit logistic regression. These features only use training edges, and if a candidate pair is itself a training edge,
 I subtract it from the degree counts so the model can't see its own answer.
 
-The GCN is a 2-layer encoder with a dot-product decoder, trained with binary cross-entropy. I run it
-three ways: no regularization, dropout (0.5) plus weight decay (5e-4), and "structure only," where every
+The GCN is run three ways: no regularization, dropout (0.5) plus weight decay (5e-4), and "structure only," where every
 node's word features are replaced with a constant (this run also uses dropout and weight decay). Test
 scores come from the epoch with the best validation AUC, and everything is averaged over 5 random splits.
 

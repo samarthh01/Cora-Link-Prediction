@@ -1,4 +1,4 @@
-# Link Prediction on Cora: SQL Features vs. a GCN
+# Link Prediction on Cora: SQL Features vs. GCN
 
 I predict missing citation links in the Cora graph (2,708 papers, 5,278 citation edges) and compare
 two approaches: hand-built structural features computed in SQL, and a 2-layer GCN in PyTorch Geometric.

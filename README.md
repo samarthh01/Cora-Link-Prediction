@@ -1,8 +1,8 @@
 # Link Prediction on Cora: SQL Features vs. GCN
 
-I predict missing citation links in the Cora graph (2,708 papers, 5,278 citation edges) and compare
+Predicts missing citation links in the Cora graph (2,708 papers, 5,278 citation edges) and compares
 two approaches: structural features built with SQL and pandas, and a 2-layer GCN in PyTorch Geometric.
-I also test the GCN with and without regularization, and with node features removed.
+Also tests the GCN with and without regularization, and with node features removed.
 
 ## Approach
 Edges are split 85/5/10 into train, validation, and test, with an equal number of random non-edges
